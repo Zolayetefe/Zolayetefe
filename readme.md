@@ -1,6 +1,8 @@
 # 💫 About Me:
-I'm Zelalem Tefera<br>Backend Developer<br>I love building scalable APIs, solving problems, and exploring system design
 
+I'm Zelalem Tefera
+Backend Developer
+Passionate about crafting scalable, high-performance APIs, tackling complex backend challenges, and diving deep into system architecture and design.
 
 ## 🌐 Socials:
 [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:zedoyetefe@gmail.com) 
