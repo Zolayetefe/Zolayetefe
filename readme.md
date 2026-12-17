@@ -1,33 +1,79 @@
-# 💫 About Me:
-
-## Zelalem Tefera
+# Zelalem Tefera
 
 ### Backend-Focused Full-Stack Software Engineer | Fintech & Integration Engineering
 
-I'm a software engineer focused on building scalable backend systems, enterprise applications, and financial technology solutions. I specialize in Node.js, TypeScript, REST API development, and system integrations, with hands-on experience integrating banking systems, payment services, and enterprise platforms.
+I build backend systems and enterprise applications, specializing in **Node.js**, **TypeScript**, **REST APIs**, and **system integrations**. My hands-on experience spans banking systems, **Oracle Core Banking** integrations, **WSO2** middleware, and payment services, alongside full-stack web development when products require end-to-end delivery. I am interested in DevOps, cloud infrastructure, system architecture, and reliable software engineering.
 
-I enjoy solving complex engineering challenges, designing reliable architectures, and building secure, maintainable applications. I'm also passionate about DevOps, cloud infrastructure, and continuously improving my engineering skills.
-
-## 🌐 Socials:
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/zelalem-tefera/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:zedoyetefe@gmail.com)
-
-# 💻 Tech Stack:
-
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=for-the-badge&logo=render&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![Linode](https://img.shields.io/badge/linode-00A95C?style=for-the-badge&logo=linode&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![.Net](https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white) ![Angular.js](https://img.shields.io/badge/angular.js-%23E23237.svg?style=for-the-badge&logo=angularjs&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![Fastify](https://img.shields.io/badge/fastify-%23000000.svg?style=for-the-badge&logo=fastify&logoColor=white) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) ![NestJS](https://img.shields.io/badge/nestjs-%23E0234E.svg?style=for-the-badge&logo=nestjs&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white) ![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=for-the-badge&logo=nginx&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![Prisma](https://img.shields.io/badge/Prisma-3982CE?style=for-the-badge&logo=Prisma&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![GitLab](https://img.shields.io/badge/gitlab-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white)
-
-# 📊 GitHub Stats:
-
-![](https://github-readme-stats.shion.dev/api?username=zolayetefe&theme=darcula&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://streak-stats.demolab.com/?user=zolayetefe&theme=darcula&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=zolayetefe&theme=darcula&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
-
-## 🏆 GitHub Trophies
-
-![](https://github-profile-trophy.vercel.app/?username=zolayetefe&theme=default&no-frame=false&no-bg=true&margin-w=4)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square)](https://www.linkedin.com/in/zelalem-tefera/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-111827?style=flat-square&logo=googlechrome&logoColor=white)](https://zelalem-tefera.com/)
+[![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:zedoyetefe@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Zolayetefe)
 
 ---
 
-[![](https://komarev.com/ghpvc/?username=zolayetefe&icon=0&color=0)](https://visitcount.itsvg.in)
+## About Me
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+- **Backend & API Engineering:** Designing and building RESTful services, data models, and server-side applications with Node.js, TypeScript, .NET, and Python.
+- **Fintech & Banking Integrations:** Integrating core banking platforms, payment services, and enterprise middleware (WSO2 API Manager and Micro Integrator) for reliable transaction workflows.
+- **Enterprise Applications:** Delivering structured business systems with role-based access control, approval workflows, and maintainable architecture.
+- **Independent & Open-Source Work:** Designing, testing, documenting, and publishing reusable developer tools—including open-source npm packages.
+
+---
+
+## Featured Projects
+
+### ethio-date — Ethiopian & Gregorian Calendar Library
+
+An open-source, zero-dependency **TypeScript/JavaScript** npm package for bidirectional Ethiopian and Gregorian calendar conversion, built and published independently with testing, documentation, and an interactive playground.
+
+- **Key Capabilities:**
+  - Bidirectional Ethiopian ↔ Gregorian date conversion with strict validation
+  - Timezone-aware current date utilities and Ge'ez numeral conversion
+  - Built-in localization for **English**, **Amharic**, **Tigrinya**, and **Afaan Oromo**
+  - Full TypeScript definitions (ESM & CJS) and an interactive web playground
+
+[![GitHub](https://img.shields.io/badge/Source_Code-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Zolayetefe/ethio-date)
+[![npm](https://img.shields.io/badge/npm_Package-CB3837?style=flat-square&logo=npm&logoColor=white)](https://www.npmjs.com/package/ethio-date)
+[![Live Playground](https://img.shields.io/badge/Live_Playground-2563EB?style=flat-square)](https://zolayetefe.github.io/ethio-date/playground/)
+
+---
+
+| Project | Overview | Key Engineering Highlights |
+| :--- | :--- | :--- |
+| **Mekelle Land Management & Revenue Information System** | Enterprise municipal platform for land administration and revenue collection. | Role-based access control (RBAC), maker-checker approval workflows, bulk Excel operations, and multilingual support. |
+| **Smart QR Digital Menu** | QR-based digital menu web application built with **Next.js**. | Fast QR-driven menu browsing, responsive mobile-first UI, and full-stack TypeScript architecture. |
+
+---
+
+## Technology Stack
+
+| Category | Technologies |
+| :--- | :--- |
+| **Languages** | ![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=flat-square&logo=javascript&logoColor=F7DF1E) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![C#](https://img.shields.io/badge/C%23-239120?style=flat-square) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) |
+| **Backend** | ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![Express.js](https://img.shields.io/badge/Express.js-404D59?style=flat-square&logo=express&logoColor=white) ![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white) ![Fastify](https://img.shields.io/badge/Fastify-000000?style=flat-square&logo=fastify&logoColor=white) ![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat-square) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) |
+| **Frontend** | ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white) ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white) |
+| **Databases** | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![Oracle](https://img.shields.io/badge/Oracle-F80000?style=flat-square) ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) |
+| **API & Integration** | ![REST APIs](https://img.shields.io/badge/REST_APIs-02569B?style=flat-square) ![WSO2 API Manager](https://img.shields.io/badge/WSO2_API_Manager-FF7300?style=flat-square) ![WSO2 Micro Integrator](https://img.shields.io/badge/WSO2_Micro_Integrator-FF7300?style=flat-square) ![Payment Integrations](https://img.shields.io/badge/Payment_Integrations-0F766E?style=flat-square) |
+| **DevOps & Infrastructure** | ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black) ![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) |
+
+---
+
+## Engineering Focus
+
+- **Backend Architecture & API Design:** Clean service boundaries, validation, error handling, and predictable REST contracts.
+- **Banking & Payment Integrations:** Connecting core banking platforms, payment gateways, and settlement/verification flows.
+- **Distributed Systems & Enterprise Applications:** Reliable multi-user workflows, auditability, and integration middleware.
+- **API Security & Identity Management:** Access control, authentication, and secure gateway mediation.
+- **DevOps, Deployment Automation & Infrastructure:** Containerization, reverse proxying, Linux server operations, and CI/CD pipelines.
+
+---
+
+## GitHub Statistics
+
+<p align="center">
+  <img src="https://github-readme-stats.shion.dev/api?username=Zolayetefe&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="Zolayetefe's GitHub stats" height="175" />
+  <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=Zolayetefe&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&layout=compact" alt="Zolayetefe's top languages" height="175" />
+</p>
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=Zolayetefe&theme=tokyonight&hide_border=true" alt="Zolayetefe's contribution streak" />
+</p>
